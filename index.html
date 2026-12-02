@@ -164,15 +164,6 @@ import { getFirestore, doc, setDoc, getDoc, collection, addDoc, getDocs, deleteD
 
 // ===== GANTI DI SINI DENGAN FIREBASE BARU KAMU =====
 const firebaseConfig = {
-  // Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-import { getAnalytics } from "firebase/analytics";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
-
-// Your web app's Firebase configuration
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
-const firebaseConfig = {
   apiKey: "AIzaSyD3T83yYHyajahMgcAfsjz_xZSJXfYaNAs",
   authDomain: "deegiz-hub-new.firebaseapp.com",
   projectId: "deegiz-hub-new",
@@ -181,8 +172,7 @@ const firebaseConfig = {
   appId: "1:43633241745:web:3f15215d905b8f44759930",
   measurementId: "G-XMXBKH7NT0"
 };
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
+// ===================================================
 const analytics = getAnalytics(app);
 // ===================================================
 
